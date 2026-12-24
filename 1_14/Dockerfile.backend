@@ -1,1 +1,21 @@
-# use here COPY 1_13 .
+FROM golang:1.16
+
+WORKDIR /usr/src/app
+
+
+ENV PORT=8080
+
+ENV REQUEST_ORIGIN=http://127.0.0.1:5001
+
+COPY 1_13 .
+
+RUN go test ./...
+
+RUN go build
+
+RUN chmod +x ./server
+
+
+CMD ["./server"]
+
+
