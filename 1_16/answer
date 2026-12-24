@@ -1,0 +1,9 @@
+App URL: https://roman-numeral-converter-foaa.onrender.com/
+
+I containerized my Roman Numeral Converter (HTML, CSS and JavaScript) using a Dockerfile based on nginx:stable-alpine, and pushed the image to
+Docker Hub as zenald/roman-numeral-converter:latest.
+
+I then deployed it to Render as a Web Service using the existing Docker Hub image,
+and set the environment variable PORT=80 to match the port Nginx listens on.
+
+Finally, I verified that the app loads and converts numbers correctly over HTTPS.
